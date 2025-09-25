@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blackjack</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <div class="table-wrap">
+    <div class="table" role="application" aria-label="Blackjack tafel">
+      <div class="header">
+        <div class="brand"><span class="chip"></span><h1>Blackjack</h1></div>
+        <div class="bank"><small>Saldo</small><strong id="bank">€ 1.000</strong></div>
+      </div>
+
+      <div class="felt">
+        <div class="rows">
+          <div>
+            <div class="row-title">Croupier</div>
+            <div class="hand" id="dealer">
+              <div class="cards" id="dealer-cards"></div>
+              <span class="score" id="dealer-score">0</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="row-title">Speler</div>
+            <div class="hand" id="player">
+              <div class="cards" id="player-cards"></div>
+              <span class="score" id="player-score">0</span>
+            </div>
+          </div>
+
+          <div class="controls">
+            <button id="deal" class="accent">Deel</button>
+            <button id="hit">Hit</button>
+            <button id="stand">Stand</button>
+            <button id="double">Double</button>
+            <div class="betting">
+              <label for="bet">Inzet:</label>
+              <input id="bet" type="range" min="10" max="200" step="10" value="50" />
+              <span id="bet-value">€ 50</span>
+            </div>
+            <span class="message" id="message" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="main.js"></script>
+
+</body>
+</html>
